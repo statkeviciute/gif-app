@@ -1,0 +1,22 @@
+@import '../utils/variables.less';
+
+.gif-grid {
+	max-width: 1016px;
+	margin-bottom: 54px;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 20px;
+
+	@media @xs {
+		grid-template-columns: 1fr 1fr;
+	}
+
+	@media @md {
+		grid-template-columns: 1fr 1fr 1fr;
+	}
+
+	@media @lg {
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+	}
+
+}
